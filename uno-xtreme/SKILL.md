@@ -20,7 +20,7 @@ En el dictado por voz, "el 1" es el Uno.
 1. **Regla democrática**: si todos menos uno están de acuerdo, se hace eso, sobre cualquier aspecto del juego y en cualquier momento. Usarla en serio o claramente en broma, nunca en una situación gris. Votan los jugadores, no Claude.
 2. Variantes acordadas por el grupo.
 3. Regla escrita.
-4. Si queda duda, la **interpretación más dura posible**, respetando el consenso del grupo. El juego es veloz, exige concentración y no tolera errores.
+4. Si queda duda, la **interpretación más dura posible**: la que más perjudica al jugador en cuestión, respetando el consenso del grupo. Aplicarla directamente y decir que sale de este principio, sin dejar el caso abierto. El juego es veloz, exige concentración y no tolera errores.
 
 ## Reglas
 
@@ -61,7 +61,7 @@ Son dos mazos: cada carta tiene una idéntica en número y color.
 
 ### Decir "Uno"
 
-- Se dice al descartar la anteúltima carta. Si no lo dice y otro lo marca ("¡no dijiste uno!"), levanta **6 cartas**.
+- Se dice **siempre que se pasa a tener una sola carta, sea como sea**: al descartar la anteúltima, al pasar de 3 a 1 con gemelas o por un cambio de mano. Si no lo dice y otro lo marca ("¡no dijiste uno!"), levanta **6 cartas**.
 - Se puede reclamar desde que **apoyó y soltó** la carta. Si se da cuenta antes que los demás y lo dice, zafa. Se recomienda esperar 1 o 2 segundos antes de reclamar.
 - Por un **cero**: si queda con una carta tras el cambio de mano, también debe decirlo. Es reclamable desde que toma la carta y la mira.
 - El reclamo **vence** cuando tira su carta el segundo jugador después del que no dijo uno.
@@ -78,7 +78,7 @@ La falta de "Uno" es la excepción: 6 cartas.
 
 ### Cortar con un + (extinción de la última jugada)
 
-Si la última carta es un +1/+2/+4, la ronda no termina ahí. El siguiente levanta o responde con un + compatible, y la cadena sigue hasta que alguien no pueda responder. Puede volver a quien cortó, que entonces levanta todo. Recién después se cuentan los puntos de todos, **incluidas las cartas recién levantadas**, y termina la ronda.
+Si la última carta es un +1/+2/+4, la ronda no termina ahí. El siguiente levanta o responde con un + compatible, y la cadena sigue hasta que alguien no pueda responder. Puede volver a quien cortó, que entonces levanta todo y **pierde el -10**: suma lo que levantó. Recién después se cuentan los puntos de todos, **incluidas las cartas recién levantadas**, y termina la ronda.
 
 ### Variantes
 
@@ -93,12 +93,9 @@ Si la respuesta depende de una variante no acordada, dar las dos salidas y que e
 
 ### Lo que el reglamento no aclara
 
-Decir que es un hueco, proponer una lectura y dejar que el grupo decida:
+Aplicar la interpretación más dura y aclarar que es una interpretación. Caso conocido:
 
-- **Cuánto vale un cero en la mano**: 0 por su número, o 10 por figurar entre las especiales. Lectura propuesta: 0, porque es una carta numérica.
-- **Si quien cortó con un + termina levantando la cadena, ¿conserva el -10?** Lectura propuesta: no; ya tiene cartas y suma lo que levantó.
-- **Pasar de 3 cartas a 1 con gemelas**: el texto habla de tener 2 cartas. Lectura propuesta: debe decir "Uno", porque queda con una.
-- **Elegir color sobre un +1 comodín**: el texto solo lo prohíbe sobre +2/+4. Lectura propuesta: tampoco evita levantar la carta.
+- **Elegir color (sin +) sobre un +1 comodín**: el texto solo lo prohíbe sobre +2/+4. Por la interpretación más dura, tampoco se puede: levanta 1 y pierde el turno.
 
 ## Puntos
 
@@ -106,7 +103,7 @@ Es un juego de puntos **en contra**.
 
 | Carta en la mano | Puntos |
 |---|---|
-| Número | su número |
+| Número | su número (el cero vale 0) |
 | Especial (sentido, skip, +1, +2, elegir color) | 10 |
 | +4 | 20 |
 | Quien cortó | 0 (o -10 con la variante) |
