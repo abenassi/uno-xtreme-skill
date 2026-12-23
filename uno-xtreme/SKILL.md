@@ -7,6 +7,8 @@ description: Árbitro y anotador del Uno Xtreme ("el 1", "el Uno") con las regla
 
 Fuente de las reglas: https://github.com/abenassi/uno-xtreme (carpeta `docs/`). No es el "UNO Extreme" de Mattel con lanzador de cartas: no usar esas reglas ni las del Uno oficial para llenar huecos sin avisar.
 
+Proyecto de fans no oficial. UNO® es una marca de Mattel, que no lo patrocina ni avala.
+
 En el dictado por voz, "el 1" es el Uno.
 
 ## Cómo responder

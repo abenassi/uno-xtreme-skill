@@ -1,36 +1,49 @@
 # uno-xtreme-skill
 
-Skill para que Claude sea árbitro y anotador del [Uno Xtreme](https://github.com/abenassi/uno-xtreme), la versión potenciada NO oficial del UNO.
+Una skill para que tu agente de IA sea árbitro y anotador del **Uno-Xtreme**: responde dudas de reglas, resuelve controversias y lleva los puntos mientras se los cantan.
 
-## Qué hace
+> Proyecto de fans, gratuito y **no oficial**, sin afiliación con Mattel. [Ver aviso](#aviso-legal).
 
-- Responde dudas sobre las reglas.
-- Resuelve controversias y jugadas complicadas, y distingue regla escrita, variante e interpretación.
-- Lleva los puntos mientras se los cantan, también por voz.
+## Instalar en Claude (2 pasos)
 
-## Instalación
+1. **[Descargá uno-xtreme.zip](https://github.com/abenassi/uno-xtreme-skill/raw/main/uno-xtreme.zip)**. No lo descomprimas.
+2. Entrá a **[claude.ai/customize/skills](https://claude.ai/customize/skills)**, tocá **+** → **Create skill** → **Upload a skill** y elegí el archivo.
 
-**App de Claude:** descargá [`uno-xtreme.skill`](https://github.com/abenassi/uno-xtreme-skill/raw/main/uno-xtreme.skill) y subilo como skill desde la configuración de Claude. Es un archivo zip: si no lo acepta, cambiale la extensión a `.zip`.
+Listo. Abrí un chat nuevo y escribí: *"Estamos jugando al Uno-Xtreme, anotá los puntos"*.
 
-**Claude Code:**
+<details>
+<summary>¿No te aparece la opción?</summary>
+
+- Si en el menú ves **Plugins** en lugar de **Customize**: entrá a [claude.ai/plugins](https://claude.ai/plugins) → **Add** → **Upload plugin** y subí el mismo archivo.
+- Revisá que la creación de archivos y ejecución de código esté activada en **Settings → Capabilities**.
+- Si tu cuenta es de una empresa, puede que un administrador tenga que habilitar las skills.
+
+</details>
+
+## Instalar en otros agentes
+
+Claude Code, Codex, Cursor, Gemini CLI y otros, con [Node.js](https://nodejs.org) instalado:
 
 ```bash
-git clone https://github.com/abenassi/uno-xtreme-skill
-mkdir -p ~/.claude/skills
-cp -r uno-xtreme-skill/uno-xtreme ~/.claude/skills/
+npx skills add abenassi/uno-xtreme-skill -g
 ```
+
+¿Tu agente no usa skills? Pegale en el chat el contenido de [`SKILL.md`](uno-xtreme/SKILL.md).
 
 ## Qué preguntarle
 
-- "Estamos jugando al Uno Xtreme. Somos Ana, Beto, Caro y Dani. Cortar vale -10. Anotá los puntos."
-- "Ana 22, Beto menos 10, Caro 43, Dani 8."
+- "Somos Ana, Beto, Caro y Dani. Cortar vale -10. Anotá: Ana 22, Beto menos 10, Caro 43, Dani 8."
 - "Me tiraron un +4 comodín y eligieron rojo. ¿Puedo responder con un +2 azul?"
 - "Beto cortó con un +2. ¿Terminó la ronda?"
 - "Dani no dijo uno y ya jugaron dos. ¿Se lo puedo reclamar?"
 - "Mostrame toda la historia de puntos de Caro."
 
-## Reglas
+## De dónde salen las reglas
 
-El reglamento completo está en [abenassi/uno-xtreme](https://github.com/abenassi/uno-xtreme). Si hay diferencias, vale ese texto. Los huecos que la skill interpreta están marcados como tales en [`SKILL.md`](uno-xtreme/SKILL.md).
+Del repositorio original, **[abenassi/uno-xtreme](https://github.com/abenassi/uno-xtreme)** ([versión para leer](https://abenassi.github.io/uno-xtreme/)). Son reglas caseras que un grupo de argentinos empezó a desarrollar en Nueva Zelanda en 2008 y publicó en GitHub el 18 de agosto de 2018. Si algo difiere, vale ese texto.
 
-UNO es una marca de Mattel. Este proyecto no es oficial ni está afiliado a Mattel.
+## Aviso legal
+
+UNO® es una marca de Mattel. Este proyecto no es de Mattel ni está afiliado, patrocinado, autorizado o avalado por Mattel. No reclamamos ningún derecho sobre la marca.
+
+"Uno-Xtreme" es el nombre de estas reglas caseras; no es el producto UNO Extreme de Mattel.
