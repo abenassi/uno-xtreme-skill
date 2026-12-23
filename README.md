@@ -47,3 +47,7 @@ Del repositorio original, **[abenassi/uno-xtreme](https://github.com/abenassi/un
 UNO® es una marca de Mattel. Este proyecto no es de Mattel ni está afiliado, patrocinado, autorizado o avalado por Mattel. No reclamamos ningún derecho sobre la marca.
 
 "Uno-Xtreme" es el nombre de estas reglas caseras; no es el producto UNO Extreme de Mattel.
+
+## Licencia
+
+Esta skill se publica bajo [CC BY 4.0](LICENSE): podés usarla, compartirla y adaptarla, incluso con fines comerciales, si citás a Agustín Benassi y el grupo de Uno-Xtreme, enlazás a este repositorio e indicás tus cambios. La licencia no cubre marcas de terceros.
